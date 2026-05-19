@@ -149,6 +149,7 @@ API is now running at `http://localhost:8000` ✅
 
 ## 📁 Project Structure
 
+```
 products-api/
 ├── src/
 │   ├── ProductController.php  # API Logic
@@ -158,7 +159,7 @@ products-api/
 ├── vendor/                    # Dependencies
 ├── composer.json
 └── index.php                  # Entry Point
-
+```
 ## 👩‍💻 Author
 **Muskan Rajpoot**
 Made with ❤️ for Acural Solutions PHP Assessment
